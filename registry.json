@@ -23,6 +23,15 @@
           "releaseDate": "2026-10-10"
         },
         {
+          "version": "1.32.0",
+          "minTentacleVersion": "1.50.0",
+          "maxTentacleVersion": null,
+          "downloadUrl": "https://github.com/Knaox/Tentacle-Plugin-Vigie/releases/download/v1.32.0/plugin-vigie-v1.32.0.tar.gz",
+          "checksum": "sha256:f697fa7bbb5978ec18cd23d6d8b0cada5a8184ba87a17533327df214e91e04e9",
+          "changelog": "### FR\n- **Vigie dans la nouvelle application de bureau Tentacle** : Découvrir, le catalogue, le calendrier des sorties, Mes demandes, la fiche d'un titre, ses saisons et la page d'une personne s'affichent nativement, au même soin que le reste de l'application\n- **Demander un film en un clic** depuis sa fiche : « Demander » est le premier bouton, et un choix de qualité n'apparaît que s'il y en a un à faire ; une série garde « Choisir les saisons »\n- **L'état d'une demande se lit d'un coup d'œil** : « Demandé », « En route », « Disponible », sur les affiches comme sur la fiche\n- Les réglages de Vigie, ses utilisateurs et ses profils se règlent aussi depuis l'application de bureau\n- Demande le serveur Tentacle 1.50.0 ou plus récent ; les serveurs plus anciens gardent la version 1.31.0\n### EN\n- **Vigie in the new Tentacle desktop app**: Discover, the catalog, the release calendar, My requests, a title's page, its seasons and a person's page are drawn natively, with the same care as the rest of the app\n- **Request a movie in one click** from its page: \"Request\" is the first button, and a quality choice only shows when there is one to make; a series keeps \"Choose seasons\"\n- **A request's status at a glance**: \"Requested\", \"On the way\", \"Available\", on posters and on the title page\n- Vigie's settings, users and profiles can also be managed from the desktop app\n- Requires Tentacle server 1.50.0 or later; older servers keep version 1.31.0",
+          "releaseDate": "2026-11-30"
+        },
+        {
           "version": "1.31.0",
           "minTentacleVersion": "1.30.0",
           "maxTentacleVersion": null,
