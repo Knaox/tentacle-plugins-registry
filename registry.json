@@ -23,6 +23,15 @@
           "releaseDate": "2026-10-10"
         },
         {
+          "version": "1.33.0",
+          "minTentacleVersion": "1.50.0",
+          "maxTentacleVersion": null,
+          "downloadUrl": "https://github.com/Knaox/Tentacle-Plugin-Vigie/releases/download/v1.33.0/plugin-vigie-v1.33.0.tar.gz",
+          "checksum": "sha256:65dd3a8218565ed6afbf9974a4291d663f9b69d5e48443ae1534bc8d843c609d",
+          "changelog": "### FR\n- **La fiche d'un titre en pleine largeur** dans l'application de bureau : la distribution et les titres similaires ne sont plus coupés ; les saisons se choisissent en pastilles, et la saison ouverte montre ses épisodes — vignette, date et heure, durée, résumé court et état : disponible, en route avec son avancement, demandé, manquant, pas encore sorti…\n- **Ma liste, J'aime et Noter sur la fiche d'un titre**, avec leur état ; un titre pas encore là se met de côté pour son arrivée\n- Le calendrier encadre toujours le jour même, et passe au lendemain à minuit\n- Les vignettes d'épisodes s'affichent aussi avec Seerr 3 et quand TVDB fournit les métadonnées (animés) ; un épisode sans image ne clignote plus\n- Demande le serveur Tentacle 1.50.0 ou plus récent ; les serveurs plus anciens gardent la version 1.31.0\n### EN\n- **A title's page uses the full width** in the desktop app: the cast and similar titles are no longer cut off; seasons are picked as pills, and the open season lists its episodes — thumbnail, date and time, runtime, short summary and status: available, on the way with its progress, requested, missing, not yet released…\n- **My List, Like and Rate on a title's page**, with their state; a title that is not there yet is set aside for its arrival\n- The calendar always frames today, and moves on to the next day at midnight\n- Episode thumbnails also show with Seerr 3 and when TVDB provides the metadata (anime); an episode without an image no longer flickers\n- Requires Tentacle server 1.50.0 or later; older servers keep version 1.31.0",
+          "releaseDate": "2026-12-14"
+        },
+        {
           "version": "1.32.0",
           "minTentacleVersion": "1.50.0",
           "maxTentacleVersion": null,
